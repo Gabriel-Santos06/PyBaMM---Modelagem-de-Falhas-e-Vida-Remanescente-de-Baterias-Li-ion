@@ -1,0 +1,31 @@
+
+# ==============================
+# .gitignore para projeto PyBaMM
+# ==============================
+
+# Ambientes virtuais (não versionar)
+venv/
+.venv/
+pyvenv/
+
+# Checkpoints do Jupyter Notebook
+.ipynb_checkpoints/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de build e pacotes
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Logs
+*.log
+
+# Arquivos do sistema (Windows/Mac)
+.DS_Store
+Thumbs.db
